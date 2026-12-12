@@ -270,9 +270,9 @@
       amount: 5
     Saline:
       amount: 10
-# SS220 new-recipe-ambuzol-ambuzol+ update end
   products:
     AmbuzolPlus: 5
+# SS220 new-recipe-ambuzol-ambuzol+ update end
 
 - type: reaction
   id: Synaptizine
